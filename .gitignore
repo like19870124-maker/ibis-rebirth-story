@@ -1,0 +1,5 @@
+*.docx
+*.pdf
+.gh-auth-*.txt
+.DS_Store
+Thumbs.db
